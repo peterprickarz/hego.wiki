@@ -8,7 +8,7 @@ This class represents a Houdini asset node(HDA), you can use it to instantiate y
 * `void connect_input(other_node, input_index)` connects another instantiated HEGoNode to this node. As an example, if you want to feed a spline, you'd connect a HEGoCurveInputNode.
 * `void set_parm(parm_name, value)` sets a parameter on the HDA. It tries to figure out the type based on the variable you feed it, and will produce an error if it doesn't match the type in Houdini
 * `void fetch_points(fetch_point_config)` fetches points(usually for instancing) in a recursive dictionary format according to the [config](https://github.com/peterprickarz/hego/wiki/HEGoFetchPointsConfig) provided
-* `void fetch_surfaces(fetch_surface_config)` fetches surfaces(meshes) in a recursive dictionary format according to the config provided
+* `void fetch_surfaces(fetch_surface_config)` fetches surfaces(meshes) in a recursive dictionary format according to the [config](https://github.com/peterprickarz/hego/wiki/HEGoFetchSurfacesConfig) provided
 
 # Example(GDScript)
 This is the fence generator contained in the demo project in the repo
