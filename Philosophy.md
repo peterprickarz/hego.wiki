@@ -1,5 +1,5 @@
-### My Background
-I'm a Procedural TA in the AAA games industry. I have worked with both proprietary engines with Houdini Engine integrations, as well as Houdini Engine in Unreal and Unity. I started this project to mostly learn C++, and because I bring the experience of using Houdini for game development professionally. Basically, this integration follows a philosophy of how I wish Houdini Engine worked in other engines I use(d) day to day in my job.
+### Background
+Coming from a procedural TA in games background, this seemed like a really cool project to learn C++. You'll probably find horrible code, but some cool ideas as I've used Houdini Engine integrations for years at my job and know most of the pain points of the integrations in Unity and Unreal. 
 # Introduction
 This Houdini Engine integration differs vastly from the official SideFx integrations in Houdini and Unreal. The goal of this page is to give you an idea of how this works, why decisions were made, and some benefits and drawbacks of this approach. If you plan to contribute, please consider the philosophy described on this page.
 # Official Houdini Engine integrations
