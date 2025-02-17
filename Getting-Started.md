@@ -6,3 +6,6 @@ Make sure you have the correct Houdini version installed. Currently it only work
 
 # Installation
 Simply download the release and unzip into your Godot project. In the project settings, make sure to enable the `HEGo` addon under the `Plugins` tab
+
+# Examples
+The demo folder in the repo contains the project I use for testing/development. Even if you just download the binaries, I'd still recommend to take a look at this demo project
