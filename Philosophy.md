@@ -18,5 +18,13 @@ If you want to send a mesh over to Houdini as input, you create and instantiate 
 Initially, you will have to create UI for the tools yourself, meaning you export variables and script what happens under the hood when they are changed. Down the line, I'm planning to create a default UI, which reads an HDA and generates a dynamic UI to select inputs and change parameters using the API I'm creating.
 ## Output data
 There's a custom resource type which is a config for how you want to retrieve data. You can split by, filter, or simply read attributes. This way, how you name your attributes on the HDA side is up to you, and data is returned in a dictionary. So how you store the data is also up to you, you can use points to instance basically anything, and you can split geometry by any attributes you see fit, e.g. to set up collisions, LODs, viewing distances and so on. You can store output meshes as resources, or put them directly into the mesh variable of a MeshInstance3D.
+# Intentional limitations
+## Vertex attributes
+Godot does not have a concept of what is considered a point in Houdini. To avoid confusion between points and vertices, I decided to not handle vertex attributes at all - exactly the same things can be achieved with split points - in Houdini, you can use the point split sop and split by vertex attributes if you prefer working with vertex attributes internally.
+## Groups
+As groups are basically just integer attributes, I decided not to implement them. Instead, you can filter by, split by and read attributes on the output to achieve the same things done with groups in other integrations(e.g. Unreal)
+## Packed geometry
+Packed geometry and how it works in Houdini Engine has always been one of the most confusing and buggy things(e.g. does an attribute get read before or after unpacking?) - Having attributes to split and filter data is a lot cleaner, therefore there is no packed geo support(you can still pack and unpack within an HDA of course, but packed outputs are not read in a usable manner)
 # Conclusion
 While this API first approach might make the already tall hurdle of creating Houdini tools even higher, it also allows to make tools work exactly the way you want them to, which is hugely beneficial in a complex pipeline. It might not be the best for artists looking to dabble into Houdini, but I'm confident that experienced Houdini users will appreciate the control, and artists using tools made by others will get a smoother experience as a result.
+Additionally, I believe that the intentional limitations will make the HDA side of things easier, as it eliminates confusion and inconsistencies.
