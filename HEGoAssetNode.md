@@ -11,7 +11,7 @@ This class represents a Houdini asset node(HDA), you can use it to instantiate y
 
 # Example(GDScript)
 This is the fence generator contained in the demo project in the repo
-```
+```gdscript
 @tool
 extends MeshInstance3D # node can directly contain a mesh to be rendered
 class_name HDACurveTest # makes this node placeable directly
