@@ -7,3 +7,4 @@ As described in the [Philosphy](https://github.com/peterprickarz/hego/wiki/Philo
 * [HEGoCurveInputNode](https://github.com/peterprickarz/hego/wiki/HEGoCurveInputNode): Represents a curve input node in Houdini
 * [HEGoMergeNode](https://github.com/peterprickarz/hego/wiki/HEGoMergeNode): Represents a merge node in Houdini
 * [HEGoFetchPointsConfig](https://github.com/peterprickarz/hego/wiki/HEGoFetchPointsConfig): Configures how points are fetched from Houdini
+* [HEGoFetchSurfacesConfig](https://github.com/peterprickarz/hego/wiki/HEGoFetchSurfacesConfig): Configures how surfaces(meshes) are fetched from Houdini
