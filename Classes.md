@@ -5,4 +5,4 @@ As described in the [Philosphy](https://github.com/peterprickarz/hego/wiki/Philo
 * [HEGoAssetNode](https://github.com/peterprickarz/hego/wiki/HEGoAssetNode): Represents an asset(HDA) node in Houdini
 * [HEGoInputNode](https://github.com/peterprickarz/hego/wiki/HEGoInputNode): Represents a mesh input node in Houdini
 * [HEGoCurveInputNode](https://github.com/peterprickarz/hego/wiki/HEGoCurveInputNode): Represents a curve input node in Houdini
-* HEGoMergeNode: Represents a merge node in Houdini
+* [HEGoMergeNode](https://github.com/peterprickarz/hego/wiki/HEGoMergeNode): Represents a merge node in Houdini
