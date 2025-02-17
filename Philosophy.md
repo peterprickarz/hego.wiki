@@ -1,5 +1,5 @@
 ### Background
-Coming from a procedural TA in games background, this seemed like a really cool project to learn C++. You'll probably find horrible code, but some cool ideas as I've used Houdini Engine integrations for years at my job and know most of the pain points of the integrations in Unity and Unreal. 
+Coming from a procedural TA in games background, this seemed like a really cool project to learn C++. You'll probably find horrible code, but also some cool ideas as I've used Houdini Engine integrations for years at my job and know most of the pain points of the integrations in Unity and Unreal. 
 # Introduction
 This Houdini Engine integration differs vastly from the official SideFx integrations in Houdini and Unreal. The goal of this page is to give you an idea of how this works, why decisions were made, and some benefits and drawbacks of this approach. If you plan to contribute, please consider the philosophy described on this page.
 # Official Houdini Engine integrations
