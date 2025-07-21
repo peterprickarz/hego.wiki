@@ -1,6 +1,7 @@
 * [Home](https://github.com/peterprickarz/hego/wiki)
   * [Getting Started](https://github.com/peterprickarz/hego/wiki/Getting-Started)
   * [Classes](https://github.com/peterprickarz/hego/wiki/Classes)
+    * [HEGoNode3D](https://github.com/peterprickarz/hego/wiki/HEGoNode3D)
     * [HEGoAPI](https://github.com/peterprickarz/hego/wiki/HEGoAPI)
     * [HEGoAssetNode](https://github.com/peterprickarz/hego/wiki/HEGoAssetNode)
     * [HEgoInputNode](https://github.com/peterprickarz/hego/wiki/HEGoInputNode)
