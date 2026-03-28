@@ -1,3 +1,6 @@
+# Documentation has moved to **https://hego.readthedocs.io**
+
+
 Welcome to the Houdini Engine in Godot wiki!
 
 Installation instructions under [Getting Started](https://github.com/peterprickarz/hego/wiki/Getting-Started)
